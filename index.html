@@ -1,0 +1,2375 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Green Villa Pizza — Стратегия партизанского маркетинга</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;0,9..144,900;1,9..144,500;1,9..144,600&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
+  <style>
+    :root {
+      --paper: #FBF6EC;
+      --paper-soft: #F4EDDD;
+      --ink: #211F18;
+      --green: #33502A;
+      --green-deep: #22361B;
+      --green-soft: #E7EEDC;
+      --pink: #D6196F;
+      --pink-soft: #FBE3EF;
+      --gold: #C79A3C;
+      --line: rgba(33, 31, 24, 0.14);
+      --shadow: 0 18px 40px -18px rgba(34, 54, 27, 0.35);
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background: var(--paper);
+      color: var(--ink);
+      font-family: 'Inter', sans-serif;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      background-image:
+        radial-gradient(circle at 1px 1px, rgba(34, 54, 27, 0.05) 1px, transparent 0);
+      background-size: 22px 22px;
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    .wrap {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 0 32px;
+      position: relative;
+      z-index: 1;
+    }
+
+    h1,
+    h2,
+    h3,
+    .serif {
+      font-family: 'Fraunces', serif;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    nav {
+      position: sticky;
+      top: 0;
+      z-index: 101;
+      background: rgba(251, 246, 236, 0.86);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--line);
+    }
+
+    nav .wrap {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 72px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 700;
+      font-size: 1.05rem;
+    }
+
+    .brand .dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: var(--pink);
+    }
+
+    .navlinks {
+      display: flex;
+      gap: 30px;
+      font-size: 0.92rem;
+      font-weight: 500;
+      color: var(--green-deep);
+    }
+
+    .navlinks a {
+      opacity: .75;
+      transition: opacity .2s, color .2s;
+      position: relative;
+    }
+
+    .navlinks a:hover {
+      opacity: 1;
+      color: var(--pink);
+    }
+
+    header.hero {
+      padding: 120px 0 90px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr;
+      gap: 60px;
+      align-items: center;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.74rem;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+      color: var(--green);
+      font-weight: 600;
+      background: var(--green-soft);
+      border: 1px solid rgba(51, 80, 42, 0.25);
+      padding: 7px 14px;
+      border-radius: 99px;
+      margin-bottom: 26px;
+    }
+
+    .eyebrow .dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--pink);
+    }
+
+    h1.title {
+      font-size: clamp(2.6rem, 5vw, 4.4rem);
+      line-height: 1.04;
+      font-weight: 600;
+      letter-spacing: -0.01em;
+      color: var(--green-deep);
+    }
+
+    h1.title em {
+      font-style: italic;
+      font-weight: 500;
+      color: var(--pink);
+    }
+
+    .lede {
+      margin-top: 26px;
+      font-size: 1.14rem;
+      line-height: 1.6;
+      color: rgba(33, 31, 24, 0.78);
+      max-width: 520px;
+    }
+
+    .hero-meta {
+      margin-top: 36px;
+      display: flex;
+      gap: 36px;
+      flex-wrap: wrap;
+    }
+
+    .hero-meta div {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .hero-meta .num {
+      font-family: 'Fraunces', serif;
+      font-weight: 600;
+      font-size: 1.7rem;
+      color: var(--pink);
+    }
+
+    .hero-meta .lbl {
+      font-size: 0.78rem;
+      color: rgba(33, 31, 24, .6);
+      max-width: 140px;
+      line-height: 1.3;
+    }
+
+    .medallion-wrap {
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .medallion {
+      width: 340px;
+      height: 340px;
+      border-radius: 50%;
+      background: radial-gradient(circle at 35% 30%, #fff 0%, var(--pink-soft) 38%, #fff 100%);
+      border: 3px solid var(--pink);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      box-shadow: var(--shadow);
+      animation: float 7s ease-in-out infinite;
+    }
+
+    @keyframes float {
+
+      0%,
+      100% {
+        transform: translateY(0px) rotate(0deg);
+      }
+
+      50% {
+        transform: translateY(-12px) rotate(1.5deg);
+      }
+    }
+
+    .medallion img {
+      width: 80%;
+      height: 80%;
+      object-fit: contain;
+      z-index: 2;
+    }
+
+    .medallion-ring {
+      position: absolute;
+      inset: -18px;
+      border-radius: 50%;
+      border: 1.5px dashed rgba(214, 25, 111, 0.35);
+      animation: spin 30s linear infinite;
+    }
+
+    @keyframes spin {
+      to {
+        transform: rotate(360deg);
+      }
+    }
+
+    .medallion-tag {
+      position: absolute;
+      bottom: -6px;
+      right: 6px;
+      background: var(--green-deep);
+      color: var(--paper);
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.68rem;
+      font-weight: 600;
+      padding: 7px 12px;
+      border-radius: 99px;
+      letter-spacing: .04em;
+      box-shadow: 0 8px 18px -6px rgba(0, 0, 0, 0.4);
+    }
+
+    section {
+      padding: 96px 0;
+    }
+
+    .section-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      margin-bottom: 56px;
+      gap: 24px;
+      flex-wrap: wrap;
+    }
+
+    .section-num {
+      font-family: 'JetBrains Mono', monospace;
+      color: var(--pink);
+      font-weight: 600;
+      font-size: 0.82rem;
+      letter-spacing: .1em;
+    }
+
+    h2.section-title {
+      font-size: clamp(1.9rem, 3vw, 2.7rem);
+      font-weight: 600;
+      color: var(--green-deep);
+      margin-top: 8px;
+    }
+
+    .section-desc {
+      max-width: 440px;
+      color: rgba(33, 31, 24, .66);
+      font-size: 0.98rem;
+      line-height: 1.55;
+    }
+
+    .divider {
+      height: 1px;
+      background: linear-gradient(90deg, transparent, var(--line) 15%, var(--line) 85%, transparent);
+    }
+
+    .problem-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1px;
+      background: var(--line);
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      overflow: hidden;
+    }
+
+    .problem-card {
+      background: var(--paper);
+      padding: 34px 30px;
+    }
+
+    .problem-card .stat {
+      font-family: 'Fraunces', serif;
+      font-size: 2.6rem;
+      font-weight: 600;
+      color: var(--green);
+    }
+
+    .problem-card .stat span {
+      color: var(--pink);
+    }
+
+    .problem-card p.cap {
+      margin-top: 10px;
+      font-size: 0.92rem;
+      color: rgba(33, 31, 24, .68);
+      line-height: 1.5;
+    }
+
+    .problem-card .src {
+      margin-top: 14px;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.68rem;
+      color: rgba(33, 31, 24, .4);
+      text-transform: uppercase;
+      letter-spacing: .04em;
+    }
+
+    .menu-board {
+      background: var(--green-deep);
+      border-radius: 28px;
+      padding: 64px 56px;
+      position: relative;
+      overflow: hidden;
+      color: var(--paper);
+    }
+
+    .menu-board::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background-image: radial-gradient(circle at 1px 1px, rgba(255, 255, 255, 0.05) 1px, transparent 0);
+      background-size: 20px 20px;
+    }
+
+    .menu-head {
+      position: relative;
+      text-align: center;
+      margin-bottom: 52px;
+    }
+
+    .menu-head .kicker {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.74rem;
+      letter-spacing: .18em;
+      text-transform: uppercase;
+      color: var(--gold);
+    }
+
+    .menu-head h3 {
+      font-size: clamp(1.8rem, 3vw, 2.5rem);
+      margin-top: 10px;
+      font-weight: 600;
+    }
+
+    .menu-head .sub {
+      margin-top: 10px;
+      color: rgba(251, 246, 236, 0.62);
+      font-size: 0.95rem;
+    }
+
+    .menu-items {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      gap: 0;
+    }
+
+    .menu-item {
+      display: grid;
+      grid-template-columns: 64px 1fr auto;
+      gap: 22px;
+      align-items: start;
+      padding: 30px 6px;
+      border-bottom: 1px dashed rgba(251, 246, 236, 0.18);
+    }
+
+    .menu-item:last-child {
+      border-bottom: none;
+    }
+
+    .menu-icon {
+      width: 56px;
+      height: 56px;
+      border-radius: 50%;
+      background: rgba(251, 246, 236, 0.08);
+      border: 1px solid rgba(251, 246, 236, 0.18);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .menu-icon svg {
+      width: 28px;
+      height: 28px;
+    }
+
+    .menu-body h4 {
+      font-family: 'Fraunces', serif;
+      font-weight: 600;
+      font-size: 1.32rem;
+      color: var(--paper);
+    }
+
+    .menu-body h4 .it {
+      font-style: italic;
+      color: var(--gold);
+      font-weight: 500;
+    }
+
+    .menu-body p {
+      margin-top: 8px;
+      font-size: 0.93rem;
+      line-height: 1.6;
+      color: rgba(251, 246, 236, 0.72);
+      max-width: 560px;
+    }
+
+    .menu-tags {
+      margin-top: 14px;
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .menu-tags span {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.68rem;
+      border: 1px solid rgba(251, 246, 236, 0.25);
+      color: rgba(251, 246, 236, 0.8);
+      padding: 4px 10px;
+      border-radius: 99px;
+    }
+
+    .menu-price {
+      font-family: 'JetBrains Mono', monospace;
+      text-align: right;
+      white-space: nowrap;
+      padding-top: 4px;
+    }
+
+    .menu-price .amt {
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: var(--gold);
+    }
+
+    .menu-price .lbl {
+      display: block;
+      font-size: 0.68rem;
+      color: rgba(251, 246, 236, 0.5);
+      margin-top: 3px;
+    }
+
+    .ritual-wrap {
+      position: relative;
+      padding-left: 8px;
+    }
+
+    .ritual-line {
+      position: absolute;
+      left: 39px;
+      top: 14px;
+      bottom: 14px;
+      width: 2px;
+      background: repeating-linear-gradient(to bottom, var(--pink) 0 8px, transparent 8px 16px);
+    }
+
+    .ritual-step {
+      display: grid;
+      grid-template-columns: 80px 1fr;
+      gap: 24px;
+      position: relative;
+      padding-bottom: 46px;
+    }
+
+    .ritual-step:last-child {
+      padding-bottom: 0;
+    }
+
+    .ritual-marker {
+      width: 80px;
+      height: 80px;
+      border-radius: 50%;
+      background: var(--paper);
+      border: 2px solid var(--pink);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: 'Fraunces', serif;
+      font-weight: 700;
+      font-size: 1.5rem;
+      color: var(--pink);
+      position: relative;
+      z-index: 2;
+      box-shadow: 0 10px 22px -10px rgba(214, 25, 111, 0.4);
+    }
+
+    .ritual-content {
+      padding-top: 8px;
+    }
+
+    .ritual-content h4 {
+      font-family: 'Fraunces', serif;
+      font-size: 1.22rem;
+      font-weight: 600;
+      color: var(--green-deep);
+    }
+
+    .ritual-content p {
+      margin-top: 8px;
+      color: rgba(33, 31, 24, .7);
+      font-size: 0.95rem;
+      line-height: 1.6;
+      max-width: 600px;
+    }
+
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 18px;
+    }
+
+    .kpi-card {
+      background: var(--paper-soft);
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      padding: 28px 24px;
+    }
+
+    .kpi-card .v {
+      font-family: 'Fraunces', serif;
+      font-size: 2.2rem;
+      font-weight: 600;
+      color: var(--green-deep);
+    }
+
+    .kpi-card .v.pink {
+      color: var(--pink);
+    }
+
+    .kpi-card .l {
+      margin-top: 8px;
+      font-size: 0.85rem;
+      color: rgba(33, 31, 24, .62);
+      line-height: 1.4;
+    }
+
+    .compare-bar {
+      margin-top: 48px;
+    }
+
+    .compare-row {
+      display: grid;
+      grid-template-columns: 160px 1fr 70px;
+      align-items: center;
+      gap: 16px;
+      margin-bottom: 18px;
+    }
+
+    .compare-label {
+      font-size: 0.88rem;
+      font-weight: 600;
+      color: var(--green-deep);
+    }
+
+    .compare-track {
+      height: 14px;
+      background: var(--green-soft);
+      border-radius: 99px;
+      overflow: hidden;
+    }
+
+    .compare-fill {
+      height: 100%;
+      border-radius: 99px;
+    }
+
+    .compare-fill.green {
+      background: linear-gradient(90deg, var(--green), var(--green-deep));
+    }
+
+    .compare-fill.pink {
+      background: linear-gradient(90deg, var(--pink), #B3105A);
+    }
+
+    .compare-val {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.85rem;
+      font-weight: 700;
+      text-align: right;
+    }
+
+    .twocol {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      column-gap: 60px;
+      row-gap: 40px;
+    }
+
+    .calc-section-inputs {
+      grid-column: 1;
+      grid-row: 1;
+    }
+
+    .calc-section-budget {
+      grid-column: 1;
+      grid-row: 2;
+    }
+
+    .roi-card {
+      grid-column: 2;
+      grid-row: 1 / span 2;
+    }
+
+    .budget-list {
+      display: flex;
+      flex-direction: column;
+      gap: 0;
+    }
+
+    .budget-row {
+      display: flex;
+      justify-content: space-between;
+      padding: 16px 0;
+      border-bottom: 1px solid var(--line);
+      font-size: 0.95rem;
+    }
+
+    .budget-row .nm {
+      color: var(--ink);
+    }
+
+    .budget-row .vv {
+      font-family: 'JetBrains Mono', monospace;
+      font-weight: 600;
+      color: var(--green-deep);
+    }
+
+    .budget-row.total {
+      border-bottom: none;
+      padding-top: 22px;
+      font-weight: 700;
+    }
+
+    .budget-row.total .vv {
+      color: var(--pink);
+      font-size: 1.1rem;
+    }
+
+    .roi-card {
+      background: var(--green-deep);
+      color: var(--paper);
+      border-radius: 22px;
+      padding: 40px;
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+      justify-content: center;
+    }
+
+    .roi-card .roi-num {
+      font-family: 'Fraunces', serif;
+      font-size: 3.4rem;
+      font-weight: 700;
+      color: var(--gold);
+      transition: transform 0.25s cubic-bezier(0.175, 0.885, 0.32, 1.275), color 0.25s;
+    }
+
+    .roi-card .roi-num.pulse {
+      transform: scale(1.08);
+      color: var(--pink-soft);
+    }
+
+    .roi-card .roi-lbl {
+      font-size: 0.95rem;
+      color: rgba(251, 246, 236, 0.72);
+      line-height: 1.5;
+    }
+
+    .roi-scenarios {
+      display: flex;
+      gap: 14px;
+      margin-top: 10px;
+    }
+
+    .roi-pill {
+      background: rgba(251, 246, 236, 0.08);
+      border: 1px solid rgba(251, 246, 236, 0.18);
+      border-radius: 12px;
+      padding: 14px 16px;
+      flex: 1;
+    }
+
+    .roi-pill .t {
+      font-size: 0.68rem;
+      text-transform: uppercase;
+      letter-spacing: .06em;
+      color: rgba(251, 246, 236, 0.55);
+      font-family: 'JetBrains Mono', monospace;
+    }
+
+    .roi-pill .v {
+      font-family: 'Fraunces', serif;
+      font-weight: 600;
+      font-size: 1.3rem;
+      margin-top: 4px;
+    }
+
+    /* Sliders & Calculator Styling */
+    .calculator-inputs {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+      margin-bottom: 36px;
+      background: var(--paper-soft);
+      padding: 24px;
+      border-radius: 20px;
+      border: 1px solid var(--line);
+    }
+
+    .input-group {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .input-label-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--green-deep);
+    }
+
+    .input-value {
+      font-family: 'JetBrains Mono', monospace;
+      color: var(--pink);
+      font-weight: 700;
+      font-size: 0.95rem;
+    }
+
+    .custom-slider {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 100%;
+      height: 6px;
+      border-radius: 99px;
+      background: linear-gradient(to right, var(--pink) 0%, var(--pink) var(--pct, 50%), var(--paper-soft) var(--pct, 50%), var(--paper-soft) 100%);
+      outline: none;
+      border: 1px solid var(--line);
+      cursor: pointer;
+      transition: background 0.1s;
+    }
+
+    .custom-slider::-webkit-slider-thumb {
+      -webkit-appearance: none;
+      appearance: none;
+      height: 18px;
+      width: 18px;
+      border-radius: 50%;
+      background: var(--pink);
+      cursor: pointer;
+      border: 2px solid var(--paper);
+      box-shadow: 0 2px 6px rgba(214, 25, 111, 0.3);
+      transition: transform 0.1s;
+    }
+
+    .custom-slider::-webkit-slider-thumb:hover {
+      transform: scale(1.2);
+    }
+
+    .custom-slider::-moz-range-thumb {
+      height: 14px;
+      width: 14px;
+      border-radius: 50%;
+      background: var(--pink);
+      cursor: pointer;
+      border: 2px solid var(--paper);
+      box-shadow: 0 2px 6px rgba(214, 25, 111, 0.3);
+      transition: transform 0.1s;
+    }
+
+    .custom-slider::-moz-range-thumb:hover {
+      transform: scale(1.2);
+    }
+
+    .hyp-card {
+      background: var(--paper-soft);
+      border-radius: 24px;
+      padding: 56px;
+      border: 1px solid var(--line);
+      text-align: center;
+    }
+
+    .hyp-card .quote-mark {
+      font-family: 'Fraunces', serif;
+      font-size: 4rem;
+      color: var(--pink);
+      line-height: 0.5;
+      opacity: .5;
+    }
+
+    .hyp-card p.hyp-text {
+      font-family: 'Fraunces', serif;
+      font-style: italic;
+      font-weight: 500;
+      font-size: clamp(1.2rem, 2vw, 1.55rem);
+      line-height: 1.5;
+      color: var(--green-deep);
+      max-width: 780px;
+      margin: 0 auto;
+    }
+
+    .confirm-row {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+      margin-top: 48px;
+    }
+
+    .confirm-card {
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 26px;
+    }
+
+    .confirm-card .tag {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.7rem;
+      color: var(--pink);
+      text-transform: uppercase;
+      letter-spacing: .06em;
+      font-weight: 700;
+    }
+
+    .confirm-card h5 {
+      margin-top: 10px;
+      font-family: 'Fraunces', serif;
+      font-weight: 600;
+      font-size: 1.08rem;
+      color: var(--green-deep);
+    }
+
+    .confirm-card p {
+      margin-top: 8px;
+      font-size: 0.88rem;
+      color: rgba(33, 31, 24, .65);
+      line-height: 1.5;
+    }
+
+    footer {
+      padding: 60px 0 50px;
+      border-top: 1px solid var(--line);
+    }
+
+    .foot-grid {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      flex-wrap: wrap;
+      gap: 24px;
+    }
+
+    .foot-left {
+      font-size: 0.85rem;
+      color: rgba(33, 31, 24, .55);
+      line-height: 1.6;
+    }
+
+    .foot-left b {
+      color: var(--green-deep);
+    }
+
+    @media (max-width: 980px) {
+      .hero-grid {
+        grid-template-columns: 1fr;
+        text-align: center;
+      }
+
+      .lede {
+        margin-left: auto;
+        margin-right: auto;
+      }
+
+      .hero-meta {
+        justify-content: center;
+      }
+
+      .medallion {
+        width: 240px;
+        height: 240px;
+      }
+
+      .problem-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .menu-board {
+        padding: 40px 22px;
+      }
+
+      .menu-item {
+        grid-template-columns: 48px 1fr;
+      }
+
+      .menu-price {
+        grid-column: 1/-1;
+        text-align: left;
+        padding-top: 8px;
+      }
+
+      .kpi-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .twocol {
+        display: flex;
+        flex-direction: column;
+        gap: 40px;
+      }
+
+      .calc-section-inputs {
+        order: 1;
+      }
+
+      .roi-card {
+        order: 2;
+      }
+
+      .calc-section-budget {
+        order: 3;
+      }
+
+      .confirm-row {
+        grid-template-columns: 1fr;
+      }
+
+      .navlinks {
+        display: none;
+      }
+
+      .ritual-step {
+        grid-template-columns: 60px 1fr;
+      }
+
+      .ritual-marker {
+        width: 60px;
+        height: 60px;
+        font-size: 1.1rem;
+      }
+
+      .ritual-line {
+        left: 29px;
+      }
+    }
+
+    .reveal {
+      opacity: 0;
+      transform: translateY(18px);
+      transition: opacity .7s ease, transform .7s ease;
+    }
+
+    .reveal.in {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .reveal.stagger {
+      opacity: 1;
+      transform: none;
+      transition: none;
+    }
+
+    .reveal.stagger>* {
+      opacity: 0;
+      transform: translateY(22px);
+      transition: opacity 0.7s cubic-bezier(0.215, 0.61, 0.355, 1), transform 0.7s cubic-bezier(0.215, 0.61, 0.355, 1);
+    }
+
+    .reveal.stagger.in>* {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .reveal.stagger.in>*:nth-child(1) {
+      transition-delay: 0.08s;
+    }
+
+    .reveal.stagger.in>*:nth-child(2) {
+      transition-delay: 0.2s;
+    }
+
+    .reveal.stagger.in>*:nth-child(3) {
+      transition-delay: 0.32s;
+    }
+
+    .reveal.stagger.in>*:nth-child(4) {
+      transition-delay: 0.44s;
+    }
+
+    /* Stepper Layout (Ritual) */
+    .stepper-container {
+      display: grid;
+      grid-template-columns: 300px 1fr;
+      gap: 40px;
+      background: var(--paper-soft);
+      border: 1px solid var(--line);
+      border-radius: 28px;
+      padding: 32px;
+      margin-top: 24px;
+    }
+
+    .step-tabs {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      position: relative;
+    }
+
+    .step-tab {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      padding: 14px 18px;
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      cursor: pointer;
+      transition: all 0.25s ease;
+      text-align: left;
+      color: var(--ink);
+    }
+
+    .step-tab:hover {
+      border-color: var(--pink);
+      transform: translateX(4px);
+    }
+
+    .step-tab.active {
+      background: var(--pink);
+      border-color: var(--pink);
+      color: var(--paper);
+      box-shadow: 0 12px 24px -12px rgba(214, 25, 111, 0.4);
+    }
+
+    .step-tab-num {
+      font-family: 'Fraunces', serif;
+      font-size: 1.3rem;
+      font-weight: 700;
+      color: var(--pink);
+      transition: color 0.2s;
+    }
+
+    .step-tab.active .step-tab-num {
+      color: var(--paper);
+    }
+
+    .step-tab-title {
+      font-weight: 600;
+      font-size: 0.92rem;
+    }
+
+    .step-content-panel {
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: 20px;
+      padding: 32px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      min-height: 280px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .step-panel-details {
+      display: none;
+      animation: fadeInStep 0.4s forwards;
+    }
+
+    .step-panel-details.active {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    @keyframes fadeInStep {
+      from {
+        opacity: 0;
+        transform: translateY(10px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .step-panel-details h4 {
+      font-family: 'Fraunces', serif;
+      font-size: 1.4rem;
+      color: var(--green-deep);
+      font-weight: 600;
+    }
+
+    .step-panel-details p {
+      font-size: 0.95rem;
+      line-height: 1.6;
+      color: rgba(33, 31, 24, 0.75);
+    }
+
+    /* Interactive Elements Inside Stepper Content */
+    .xylo-btn {
+      align-self: flex-start;
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background: var(--green);
+      color: var(--paper);
+      border: none;
+      padding: 10px 18px;
+      border-radius: 99px;
+      font-weight: 600;
+      font-size: 0.86rem;
+      cursor: pointer;
+      box-shadow: 0 4px 12px rgba(51, 80, 42, 0.25);
+      transition: all 0.2s;
+    }
+
+    .xylo-btn:hover {
+      background: var(--green-deep);
+      transform: translateY(-1px);
+      box-shadow: 0 6px 16px rgba(51, 80, 42, 0.35);
+    }
+
+    .xylo-btn:active {
+      transform: translateY(1px);
+    }
+
+    .candle-wrapper {
+      display: flex;
+      justify-content: center;
+      padding: 10px 0;
+    }
+
+    .candle-svg {
+      width: 80px;
+      height: 110px;
+      cursor: pointer;
+    }
+
+    .flame {
+      animation: flicker 1.5s infinite alternate ease-in-out;
+      transform-origin: center bottom;
+      transition: opacity 0.3s, transform 0.3s;
+    }
+
+    .candle-svg.extinguished .flame {
+      opacity: 0;
+      transform: scale(0);
+    }
+
+    .smoke {
+      opacity: 0;
+      transform-origin: center top;
+    }
+
+    .candle-svg.extinguished .smoke {
+      animation: riseSmoke 1.5s forwards ease-out;
+    }
+
+    @keyframes flicker {
+      0% {
+        transform: scale(1) rotate(-1deg);
+      }
+
+      100% {
+        transform: scale(1.05) rotate(1deg);
+      }
+    }
+
+    @keyframes riseSmoke {
+      0% {
+        opacity: 0.6;
+        transform: translateY(0) scale(1);
+      }
+
+      100% {
+        opacity: 0;
+        transform: translateY(-40px) scale(1.6);
+        filter: blur(3px);
+      }
+    }
+
+    .candle-hint {
+      font-size: 0.8rem;
+      color: var(--pink);
+      font-weight: 600;
+      text-align: center;
+      font-family: 'JetBrains Mono', monospace;
+    }
+
+    .polaroid-wrapper {
+      display: flex;
+      justify-content: center;
+      margin-top: 10px;
+    }
+
+    .polaroid-frame {
+      background: #fff;
+      padding: 12px 12px 24px 12px;
+      border-radius: 4px;
+      box-shadow: 0 8px 20px rgba(34, 54, 27, 0.12);
+      border: 1px solid rgba(0, 0, 0, 0.06);
+      transform: rotate(-2deg);
+      width: 160px;
+      transition: transform 0.3s;
+    }
+
+    .polaroid-frame:hover {
+      transform: rotate(1deg) scale(1.03);
+    }
+
+    .polaroid-photo {
+      width: 136px;
+      height: 136px;
+      background: #e4dec9;
+      overflow: hidden;
+      position: relative;
+      border: 1px solid rgba(0, 0, 0, 0.08);
+    }
+
+    .polaroid-photo img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      opacity: 0;
+    }
+
+    .step-panel-details.active .polaroid-photo img {
+      animation: developPhoto 3.5s 0.3s forwards cubic-bezier(0.25, 1, 0.5, 1);
+    }
+
+    @keyframes developPhoto {
+      0% {
+        opacity: 0;
+        filter: sepia(0.8) contrast(0.5) brightness(1.5) blur(2px);
+      }
+
+      40% {
+        opacity: 0.3;
+        filter: sepia(0.6) contrast(0.8) brightness(1.2) blur(1px);
+      }
+
+      100% {
+        opacity: 1;
+        filter: sepia(0.1) contrast(1) brightness(1) blur(0);
+      }
+    }
+
+    .polaroid-caption {
+      font-family: 'Fraunces', serif;
+      font-style: italic;
+      font-size: 0.72rem;
+      color: #4a4538;
+      text-align: center;
+      margin-top: 8px;
+      font-weight: 500;
+    }
+
+    /* Partnership Widget Styling */
+    .partners-widget {
+      margin-top: 18px;
+      background: rgba(251, 246, 236, 0.03);
+      border: 1px solid rgba(251, 246, 236, 0.12);
+      border-radius: 16px;
+      padding: 18px;
+    }
+
+    .partners-tabs {
+      display: flex;
+      gap: 8px;
+      margin-bottom: 14px;
+      flex-wrap: wrap;
+    }
+
+    .partner-btn {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.74rem;
+      background: rgba(251, 246, 236, 0.05);
+      border: 1px solid rgba(251, 246, 236, 0.14);
+      color: rgba(251, 246, 236, 0.75);
+      padding: 6px 12px;
+      border-radius: 99px;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+
+    .partner-btn:hover {
+      border-color: var(--gold);
+      color: var(--paper);
+    }
+
+    .partner-btn.active {
+      background: var(--gold);
+      border-color: var(--gold);
+      color: var(--green-deep);
+      font-weight: 700;
+    }
+
+    .partner-flow {
+      display: grid;
+      grid-template-columns: 1fr auto 1fr;
+      align-items: center;
+      gap: 12px;
+      background: rgba(251, 246, 236, 0.02);
+      border-radius: 10px;
+      padding: 12px;
+      border: 1px solid rgba(251, 246, 236, 0.05);
+    }
+
+    .flow-card {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .flow-card .t {
+      font-size: 0.62rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--gold);
+      font-family: 'JetBrains Mono', monospace;
+    }
+
+    .flow-card .v {
+      font-size: 0.8rem;
+      line-height: 1.4;
+      color: rgba(251, 246, 236, 0.85);
+    }
+
+    .flow-arrow {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      color: var(--gold);
+      opacity: 0.6;
+      font-size: 1.1rem;
+    }
+
+    @media (max-width: 980px) {
+      .stepper-container {
+        grid-template-columns: 1fr;
+        padding: 24px;
+        gap: 20px;
+      }
+
+      .step-tabs {
+        flex-direction: row;
+        flex-wrap: wrap;
+      }
+
+      .step-tab {
+        flex: 1 1 40%;
+        justify-content: center;
+        gap: 12px;
+        padding: 12px 14px;
+      }
+    }
+
+    .menu-toggle {
+      display: none;
+      flex-direction: column;
+      justify-content: space-between;
+      width: 24px;
+      height: 18px;
+      background: transparent;
+      border: none;
+      cursor: pointer;
+      padding: 0;
+      z-index: 102;
+    }
+
+    .menu-toggle span {
+      width: 100%;
+      height: 2px;
+      background-color: var(--green-deep);
+      transition: all 0.3s cubic-bezier(0.645, 0.045, 0.355, 1);
+      transform-origin: center;
+    }
+
+    .menu-toggle.open span:nth-child(1) {
+      transform: translateY(8px) rotate(45deg);
+    }
+
+    .menu-toggle.open span:nth-child(2) {
+      opacity: 0;
+      transform: translateX(-20px);
+    }
+
+    .menu-toggle.open span:nth-child(3) {
+      transform: translateY(-8px) rotate(-45deg);
+    }
+
+    .mobile-menu {
+      position: fixed;
+      inset: 0;
+      background: rgba(251, 246, 236, 0.95);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      z-index: 100;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+    }
+
+    .mobile-menu.open {
+      opacity: 1;
+      pointer-events: auto;
+    }
+
+    .mobile-menu-links {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 32px;
+    }
+
+    .mobile-menu-links a {
+      font-family: 'Fraunces', serif;
+      font-size: 2rem;
+      font-weight: 600;
+      color: var(--green-deep);
+      opacity: 0;
+      transform: translateY(20px);
+      transition: opacity 0.4s, transform 0.4s;
+    }
+
+    .mobile-menu.open .mobile-menu-links a {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .mobile-menu.open .mobile-menu-links a:nth-child(1) { transition-delay: 0.05s; }
+    .mobile-menu.open .mobile-menu-links a:nth-child(2) { transition-delay: 0.12s; }
+    .mobile-menu.open .mobile-menu-links a:nth-child(3) { transition-delay: 0.19s; }
+    .mobile-menu.open .mobile-menu-links a:nth-child(4) { transition-delay: 0.26s; }
+    .mobile-menu.open .mobile-menu-links a:nth-child(5) { transition-delay: 0.33s; }
+
+    @media (max-width: 980px) {
+      .menu-toggle {
+        display: flex;
+      }
+    }
+
+    @media (max-width: 768px) {
+      section {
+        padding: 60px 0;
+      }
+      .wrap {
+        padding: 0 16px;
+      }
+      header.hero {
+        padding: 80px 0 50px;
+      }
+      h1.title {
+        font-size: clamp(2rem, 7vw, 3rem);
+      }
+      h2.section-title {
+        font-size: clamp(1.5rem, 5vw, 2.2rem);
+      }
+      .kpi-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .partner-flow {
+        grid-template-columns: 1fr;
+        gap: 16px;
+        text-align: center;
+      }
+      .flow-arrow {
+        transform: rotate(90deg);
+        animation: floatArrow 1.5s infinite alternate ease-in-out;
+      }
+    }
+
+    @keyframes floatArrow {
+      0% {
+        transform: rotate(90deg) translateY(-2px);
+      }
+      100% {
+        transform: rotate(90deg) translateY(2px);
+      }
+    }
+
+    @media (max-width: 576px) {
+      .compare-row {
+        grid-template-columns: 1fr auto;
+        gap: 6px;
+      }
+      .compare-label {
+        grid-column: 1;
+        font-size: 0.84rem;
+      }
+      .compare-val {
+        grid-column: 2;
+        font-size: 0.84rem;
+      }
+      .compare-track {
+        grid-column: 1 / span 2;
+        width: 100%;
+        margin-top: 4px;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .step-tabs {
+        gap: 8px;
+      }
+      .step-tab {
+        flex: 1 1 calc(50% - 4px);
+        padding: 10px 8px;
+        flex-direction: column;
+        align-items: center;
+        gap: 4px;
+        border-radius: 12px;
+      }
+      .step-tab-title {
+        font-size: 0.74rem;
+        text-align: center;
+      }
+      .step-tab-num {
+        font-size: 1.1rem;
+      }
+      .step-content-panel {
+        padding: 20px 16px;
+        min-height: 220px;
+      }
+      .roi-scenarios {
+        flex-direction: column;
+        gap: 10px;
+      }
+      .custom-slider {
+        height: 8px;
+      }
+      .custom-slider::-webkit-slider-thumb {
+        height: 22px;
+        width: 22px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <nav>
+    <div class="wrap">
+      <div class="brand"><span class="dot"></span> GREEN VILLA PIZZA <span style="opacity:.4; font-weight:400;">/
+          стратегия</span></div>
+      <div class="navlinks">
+        <a href="#problem">Проблема</a>
+        <a href="#strategy">Стратегия</a>
+        <a href="#ritual">Ритуал</a>
+        <a href="#numbers">Эффект</a>
+        <a href="#hypothesis">Гипотеза</a>
+      </div>
+      <button type="button" class="menu-toggle" aria-label="Открыть меню" onclick="toggleMobileMenu()">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <div class="mobile-menu" id="mobile-menu">
+    <div class="mobile-menu-links">
+      <a href="#problem" onclick="toggleMobileMenu()">Проблема</a>
+      <a href="#strategy" onclick="toggleMobileMenu()">Стратегия</a>
+      <a href="#ritual" onclick="toggleMobileMenu()">Ритуал</a>
+      <a href="#numbers" onclick="toggleMobileMenu()">Эффект</a>
+      <a href="#hypothesis" onclick="toggleMobileMenu()">Гипотеза</a>
+    </div>
+  </div>
+
+  <header class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <div class="eyebrow"><span class="dot"></span> ВКР · СФУ · 2026</div>
+        <h1 class="title">Партизанский<br>маркетинг<br>для <em>своей</em> пиццерии</h1>
+        <p class="lede">Как малобюджетные инструменты коммуникации могут заменить рекламный бюджет, которого нет — на
+          примере семейной пиццерии «Green Villa Pizza» в Красноярске.</p>
+        <div class="hero-meta reveal">
+          <div><span class="num count-up" data-target="446">446</span><span class="lbl">респондентов в количественном
+              опросе</span></div>
+          <div><span class="num count-up" data-target="6">6</span><span class="lbl">экспертных глубинных интервью</span>
+          </div>
+          <div><span class="num count-up" data-target="520" data-suffix="%">520%</span><span class="lbl">прогнозируемый
+              ROI стратегии за 12 мес.</span></div>
+        </div>
+      </div>
+      <div class="medallion-wrap">
+        <div class="medallion-ring"></div>
+        <div class="medallion">
+          <img src="1.png" alt="Розовая корова">
+        </div>
+        <div class="medallion-tag">GVP since 2014</div>
+      </div>
+    </div>
+  </header>
+
+  <div class="wrap">
+    <div class="divider"></div>
+  </div>
+
+  <section id="problem">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div>
+          <div class="section-num">01 / ПРОБЛЕМА</div>
+          <h2 class="section-title">Реклама дорожает,<br>доверие к ней — нет</h2>
+        </div>
+        <p class="section-desc">Малый бизнес в сфере общественного питания не может конкурировать в бюджетах с сетями.
+          Но опрос показал: дело не только в деньгах — дело в том, кому верят гости.</p>
+      </div>
+      <div class="problem-grid reveal stagger">
+        <div class="problem-card">
+          <div class="stat"><span class="count-up" data-target="3.71" data-decimals="2">3,71</span><span>/5</span></div>
+          <p class="cap">Средний балл доверия рекомендациям друзей — выше любого другого источника информации о
+            заведении.</p>
+          <div class="src">Опрос, n=446</div>
+        </div>
+        <div class="problem-card">
+          <div class="stat"><span class="count-up" data-target="82" data-suffix="%">82%</span></div>
+          <p class="cap">Респондентов считают атмосферу и эмоции важным фактором при выборе места для праздника — не
+            менее значимым, чем кухня.</p>
+          <div class="src">Опрос, n=446</div>
+        </div>
+        <div class="problem-card">
+          <div class="stat"><span class="count-up" data-target="8" data-suffix="%">8%</span></div>
+          <p class="cap">Респондентов когда-либо получали по-настоящему запоминающееся поздравление от персонала
+            заведения. Огромный разрыв со спросом.</p>
+          <div class="src">Опрос, n=446</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="strategy">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div>
+          <div class="section-num">02 / РЕШЕНИЕ</div>
+          <h2 class="section-title">Меню стратегии</h2>
+        </div>
+        <p class="section-desc">Три инструмента партизанского маркетинга — каждый превращает уже существующий актив
+          заведения в источник органического охвата, без рекламного бюджета.</p>
+      </div>
+
+      <div class="menu-board reveal">
+        <div class="menu-head">
+          <div class="kicker">Green Villa Pizza · стратегия продвижения</div>
+          <h3>Три блюда без рекламного бюджета</h3>
+          <div class="sub">Партизанский маркетинг как сквозной принцип, а не отдельная статья расходов</div>
+        </div>
+
+        <div class="menu-items">
+          <div class="menu-item">
+            <div class="menu-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="#C79A3C" stroke-width="1.6">
+                <path d="M12 2v6M8 5l2 3M16 5l-2 3" stroke-linecap="round" />
+                <path d="M5 14c0-3 3-5 7-5s7 2 7 5-3 7-7 7-7-4-7-7Z" />
+                <circle cx="9" cy="13" r="1" fill="#C79A3C" />
+                <circle cx="15" cy="13" r="1" fill="#C79A3C" />
+              </svg>
+            </div>
+            <div class="menu-body">
+              <h4>Событийный ритуал <span class="it">«Венецианский карнавал»</span></h4>
+              <p>Три официанта, карнавальные маски, ксилофон как звуковой сигнал начала ритуала, фирменный десерт
+                «Розовая корова» и фото на поляроид — гость уносит память о заведении в руках.</p>
+              <div class="menu-tags"><span>эмоция</span><span>вовлечение</span><span>вирусность</span></div>
+            </div>
+            <div class="menu-price"><span class="amt">8 200 ₽</span><span class="lbl">запуск</span></div>
+          </div>
+
+          <div class="menu-item">
+            <div class="menu-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="#C79A3C" stroke-width="1.6">
+                <path d="M12 21s-7-5.5-7-11a7 7 0 0114 0c0 5.5-7 11-7 11Z" />
+                <circle cx="12" cy="10" r="2.4" />
+              </svg>
+            </div>
+            <div class="menu-body">
+              <h4>UGC-активация <span class="it">розовой коровы</span></h4>
+              <p>Стационарная фотозона у входа плюс облегчённая мобильная копия скульптуры для выездных активаций — на
+                городских праздниках и в локациях района, за пределами торгового центра.</p>
+              <div class="menu-tags"><span>амбиент</span><span>охват</span><span>UGC</span></div>
+            </div>
+            <div class="menu-price"><span class="amt">8 800 ₽</span><span class="lbl">запуск</span></div>
+          </div>
+
+          <div class="menu-item">
+            <div class="menu-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="#C79A3C" stroke-width="1.6">
+                <circle cx="8" cy="9" r="3" />
+                <circle cx="16" cy="9" r="3" />
+                <path d="M3 20c0-3 2.5-5 5-5s5 2 5 5M11 20c0-3 2.5-5 5-5s5 2 5 5" />
+              </svg>
+            </div>
+            <div class="menu-body">
+              <h4>Локальные партнёрства <span class="it">«Подарки от соседей»</span></h4>
+              <p>Взаимный обмен аудиторией с предприятиями района Взлётка: гость одного заведения получает комплимент в
+                другом — без затрат на рекламу, только на доверии соседей.</p>
+              <div class="menu-tags"><span>взаимность</span><span>локальность</span><span>лояльность</span></div>
+
+              <div class="partners-widget">
+                <div class="partners-tabs">
+                  <button type="button" class="partner-btn active" onclick="switchPartner('salon', event)">💅 Салон
+                    красоты</button>
+                  <button type="button" class="partner-btn" onclick="switchPartner('fitness', event)">💪
+                    Фитнес-клуб</button>
+                  <button type="button" class="partner-btn" onclick="switchPartner('flower', event)">💐 Цветы</button>
+                  <button type="button" class="partner-btn" onclick="switchPartner('book', event)">📚 Книги</button>
+                </div>
+                <div class="partner-flow">
+                  <div class="flow-card">
+                    <span class="t">Им от нас</span>
+                    <span class="v" id="partner-give">Клиент салона при чеке от 2 000 ₽ получает флаер на десерт
+                      «Розовая корова» бесплатно при заказе пиццы.</span>
+                  </div>
+                  <div class="flow-arrow">⇄</div>
+                  <div class="flow-card">
+                    <span class="t">Нам от них</span>
+                    <span class="v" id="partner-take">Наш гость при счете от 1 500 ₽ получает купон на скидку 15% на
+                      услуги салона-партнера.</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="menu-price"><span class="amt">600 ₽</span><span class="lbl">запуск</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="ritual">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div>
+          <div class="section-num">03 / СЦЕНАРИЙ</div>
+          <h2 class="section-title">Как проходит ритуал</h2>
+        </div>
+        <p class="section-desc">Формула вирусности, подтверждённая экспертами: уникальность + искренность + уважение к
+          границам гостя.</p>
+      </div>
+
+      <div class="stepper-container reveal">
+        <div class="step-tabs">
+          <button type="button" class="step-tab active" onclick="switchStep(1, this)">
+            <span class="step-tab-num">1</span>
+            <span class="step-tab-title">Сигнал & Десерт</span>
+          </button>
+          <button type="button" class="step-tab" onclick="switchStep(2, this)">
+            <span class="step-tab-num">2</span>
+            <span class="step-tab-title">Маски & Зал</span>
+          </button>
+          <button type="button" class="step-tab" onclick="switchStep(3, this)">
+            <span class="step-tab-num">3</span>
+            <span class="step-tab-title">Свеча & Желание</span>
+          </button>
+          <button type="button" class="step-tab" onclick="switchStep(4, this)">
+            <span class="step-tab-num">4</span>
+            <span class="step-tab-title">Поляроид на память</span>
+          </button>
+        </div>
+
+        <div class="step-content-panel">
+          <!-- Step 1 Content -->
+          <div class="step-panel-details active" id="step-content-1">
+            <h4>Шаг 1. Десерт и звуковой сигнал</h4>
+            <p>Первый официант выносит фирменный десерт «Розовая корова» со свечой. Второй — играет короткую праздничную
+              мелодию на ксилофоне: это звуковой маркер начала карнавала, который моментально привлекает внимание всего
+              зала.</p>
+            <button type="button" class="xylo-btn" onclick="playXylophone()">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9M13.73 21a2 2 0 0 1-3.46 0" />
+              </svg>
+              Прослушать сигнал ксилофона
+            </button>
+          </div>
+
+          <!-- Step 2 Content -->
+          <div class="step-panel-details" id="step-content-2">
+            <h4>Шаг 2. Маски и вовлечение стола</h4>
+            <p>Третий официант торжественно надевает на именинника венецианскую маску, а гостям за столом раздает маски
+              на ручке. В ритуал вовлекается вся компания — это убирает неловкость одиночного поздравления и делает
+              гостей соучастниками шоу.</p>
+          </div>
+
+          <!-- Step 3 Content -->
+          <div class="step-panel-details" id="step-content-3">
+            <h4>Шаг 3. Загадывание желания</h4>
+            <p>Короткое ритуальное приветствие в духе итальянского карнавала. Именинник загадывает желание и задувает
+              свечу под аплодисменты зала.</p>
+            <div class="candle-wrapper">
+              <svg class="candle-svg" id="ritual-candle" viewBox="0 0 100 120" onclick="blowCandle()">
+                <!-- Flame -->
+                <g class="flame" id="candle-flame">
+                  <path d="M50 20 C45 35 40 45 50 55 C60 45 55 35 50 20 Z" fill="#FF8C00" />
+                  <path d="M50 28 C47 38 45 44 50 50 C55 44 53 38 50 28 Z" fill="#FFD700" />
+                </g>
+                <!-- Wick -->
+                <line x1="50" y1="52" x2="50" y2="60" stroke="#211F18" stroke-width="3" />
+                <!-- Candle Body -->
+                <rect x="42" y="60" width="16" height="50" rx="3" fill="#D6196F" stroke="#211F18" stroke-width="2.5" />
+                <rect x="46" y="65" width="8" height="40" fill="#FBE3EF" />
+                <!-- Smoke -->
+                <g class="smoke" id="candle-smoke">
+                  <path d="M50 45 Q45 30 55 15 Q60 5 50 0" fill="none" stroke="#211F18" stroke-width="2"
+                    stroke-linecap="round" opacity="0.3" />
+                </g>
+              </svg>
+            </div>
+            <div class="candle-hint" id="candle-hint">Нажмите на свечу, чтобы задуть ее!</div>
+          </div>
+
+          <!-- Step 4 Content -->
+          <div class="step-panel-details" id="step-content-4">
+            <h4>Шаг 4. Фото на память</h4>
+            <p>Финал — моментальный снимок на поляроид, который официант вручает гостю в брендированном конверте. Это
+              физический якорь воспоминания, который гость унесет домой и поставит на полку.</p>
+            <div class="polaroid-wrapper">
+              <div class="polaroid-frame">
+                <div class="polaroid-photo">
+                  <img src="Notes_260625_004806_23f.png" alt="Снимок на память">
+                </div>
+                <div class="polaroid-caption">GVP · С Днём Рождения!</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="numbers">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div>
+          <div class="section-num">04 / ОЖИДАЕМЫЙ ЭФФЕКТ</div>
+          <h2 class="section-title">Что говорят цифры</h2>
+        </div>
+        <p class="section-desc">Готовность аудитории распространять впечатление — против фактического опыта поздравления
+          в заведениях.</p>
+      </div>
+
+      <div class="kpi-grid reveal stagger">
+        <div class="kpi-card">
+          <div class="v pink"><span class="count-up" data-target="53" data-suffix="%">0%</span></div>
+          <div class="l">запомнили бы необычное поздравление</div>
+        </div>
+        <div class="kpi-card">
+          <div class="v pink"><span class="count-up" data-target="54" data-suffix="%">0%</span></div>
+          <div class="l">рассказали бы о нём друзьям</div>
+        </div>
+        <div class="kpi-card">
+          <div class="v pink"><span class="count-up" data-target="49" data-suffix="%">0%</span></div>
+          <div class="l">опубликовали бы контент в соцсетях</div>
+        </div>
+        <div class="kpi-card">
+          <div class="v"><span class="count-up" data-target="48" data-suffix="%">0%</span></div>
+          <div class="l">учли бы ритуал при выборе заведения</div>
+        </div>
+      </div>
+
+      <div class="compare-bar reveal">
+        <div class="compare-row">
+          <div class="compare-label">Готовы делиться впечатлением</div>
+          <div class="compare-track">
+            <div class="compare-fill pink" style="width:54%"></div>
+          </div>
+          <div class="compare-val">54%</div>
+        </div>
+        <div class="compare-row">
+          <div class="compare-label">Получали такое впечатление</div>
+          <div class="compare-track">
+            <div class="compare-fill green" style="width:8%"></div>
+          </div>
+          <div class="compare-val">8%</div>
+        </div>
+      </div>
+
+      <div class="twocol" style="margin-top:64px;">
+        <div class="calc-section-inputs">
+          <h3 class="serif" style="font-size:1.5rem; font-weight:600; color:var(--green-deep); margin-bottom:20px;">
+            Параметры симуляции</h3>
+          <div class="calculator-inputs">
+            <div class="input-group">
+              <div class="input-label-row">
+                <span>Средний чек компании</span>
+                <span class="input-value" id="val-avg-bill">1 200 ₽</span>
+              </div>
+              <input type="range" id="slider-avg-bill" min="500" max="3000" step="50" value="1200" class="custom-slider"
+                style="--pct: 28%;">
+            </div>
+
+            <div class="input-group">
+              <div class="input-label-row">
+                <span>Праздников в месяц</span>
+                <span class="input-value" id="val-birthdays">60</span>
+              </div>
+              <input type="range" id="slider-birthdays" min="10" max="150" step="5" value="60" class="custom-slider"
+                style="--pct: 35.7%;">
+            </div>
+
+            <div class="input-group">
+              <div class="input-label-row">
+                <span>Конверсия в UGC / отзывы</span>
+                <span class="input-value" id="val-ugc">54%</span>
+              </div>
+              <input type="range" id="slider-ugc" min="10" max="100" step="1" value="54" class="custom-slider"
+                style="--pct: 48.8%;">
+            </div>
+          </div>
+        </div>
+
+        <div class="roi-card">
+          <div class="roi-lbl">Ожидаемый ROI (12 мес.)</div>
+          <div class="roi-num" id="dynamic-roi">520%</div>
+          <div class="roi-lbl">динамический расчет окупаемости — против среднего ROI таргетированной рекламы в 100–200%.
+          </div>
+          <div class="roi-scenarios">
+            <div class="roi-pill">
+              <div class="t">Базовый чистый доход</div>
+              <div class="v" id="dynamic-base-profit">503 360 ₽</div>
+            </div>
+            <div class="roi-pill">
+              <div class="t">Оптимистичный доход</div>
+              <div class="v" id="dynamic-opt-profit">827 446 ₽</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="calc-section-budget">
+          <h3 class="serif" style="font-size:1.5rem; font-weight:600; color:var(--green-deep); margin-bottom:20px;">
+            Расходы на маркетинг (12 мес.)</h3>
+          <div class="budget-list">
+            <div class="budget-row"><span class="nm">Запуск (маски, ксилофон, корова)</span><span class="vv">17 600
+                ₽</span></div>
+            <div class="budget-row"><span class="nm">Себестоимость подарков (динамическая)</span><span class="vv"
+                id="dynamic-cost-gifts">79 200 ₽</span></div>
+            <div class="budget-row total"><span class="nm">Итоговый бюджет</span><span class="vv"
+                id="dynamic-cost-total">96 800 ₽</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="hypothesis">
+    <div class="wrap">
+      <div class="section-head reveal"
+        style="justify-content:center; text-align:center; flex-direction:column; align-items:center;">
+        <div class="section-num">05 / ИТОГ</div>
+        <h2 class="section-title">Гипотеза подтверждена</h2>
+      </div>
+
+      <div class="hyp-card reveal">
+        <div class="quote-mark">«</div>
+        <p class="hyp-text">Внедрение инструментов партизанского маркетинга — событийного ритуала поздравления гостей с
+          днём рождения — позволит повысить эффективность маркетинговых коммуникаций предприятия общественного питания
+          при минимальных финансовых вложениях.</p>
+      </div>
+
+      <div class="confirm-row reveal stagger">
+        <div class="confirm-card">
+          <div class="tag">Теоретический уровень</div>
+          <h5>Соответствие условиям малого HoReCa</h5>
+          <p>Партизанский маркетинг — сквозной малобюджетный принцип, идеально подходящий для предприятия без рекламного
+            бюджета и с готовым визуальным символом.</p>
+        </div>
+        <div class="confirm-card">
+          <div class="tag">Эмпирический уровень</div>
+          <h5>Готовность аудитории подтверждена</h5>
+          <p>53–54% респондентов готовы запомнить и распространить нестандартное поздравление — при том что лишь 8%
+            получали подобный опыт.</p>
+        </div>
+        <div class="confirm-card">
+          <div class="tag">Расчётный уровень</div>
+          <h5>Экономика сходится</h5>
+          <p>ROI 520% против 100–200% у таргетированной рекламы — стратегия экономически выгоднее традиционных каналов
+            продвижения.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="wrap foot-grid">
+      <div class="foot-left">
+        <b>«Роль партизанского маркетинга в системе маркетинговых коммуникаций предприятия»</b><br>
+        ВКР · Сибирский федеральный университет · Направление 42.03.01 «Реклама и связи с общественностью» · 2026<br>
+        Объект практики: Green Villa Pizza, Красноярск
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Mobile menu toggle logic
+    function toggleMobileMenu() {
+      const toggle = document.querySelector('.menu-toggle');
+      const menu = document.getElementById('mobile-menu');
+      if (toggle && menu) {
+        toggle.classList.toggle('open');
+        menu.classList.toggle('open');
+        document.body.style.overflow = menu.classList.contains('open') ? 'hidden' : '';
+      }
+    }
+
+    // Stepper logic (Ritual)
+    function switchStep(stepNum, element) {
+      document.querySelectorAll('.step-tab').forEach(btn => btn.classList.remove('active'));
+      element.classList.add('active');
+
+      document.querySelectorAll('.step-content-panel .step-panel-details').forEach(panel => {
+        panel.classList.remove('active');
+      });
+
+      const targetPanel = document.getElementById(`step-content-${stepNum}`);
+      if (targetPanel) {
+        targetPanel.classList.add('active');
+      }
+    }
+
+    // Interactive Candle Blow
+    function blowCandle() {
+      const candle = document.getElementById('ritual-candle');
+      const hint = document.getElementById('candle-hint');
+      if (candle && !candle.classList.contains('extinguished')) {
+        candle.classList.add('extinguished');
+        if (hint) {
+          hint.innerText = 'Свеча задута! Желание загадано ✨';
+          hint.style.color = 'var(--green)';
+        }
+      } else if (candle) {
+        candle.classList.remove('extinguished');
+        if (hint) {
+          hint.innerText = 'Нажмите на свечу, чтобы задуть ее!';
+          hint.style.color = 'var(--pink)';
+        }
+      }
+    }
+
+    // Web Audio API Xylophone Synthesis
+    let audioCtx = null;
+    function playXylophone() {
+      if (!audioCtx) {
+        audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+      }
+
+      if (audioCtx.state === 'suspended') {
+        audioCtx.resume();
+      }
+
+      const now = audioCtx.currentTime;
+
+      // Xylophone notes: G5 (783.99 Hz), C6 (1046.50 Hz), E6 (1318.51 Hz)
+      const notes = [783.99, 1046.50, 1318.51];
+      const delays = [0, 0.15, 0.3];
+
+      notes.forEach((freq, idx) => {
+        const osc = audioCtx.createOscillator();
+        const gainNode = audioCtx.createGain();
+
+        osc.type = 'triangle'; // triangle wave gives a pleasant wood-strike tone
+        osc.frequency.setValueAtTime(freq, now + delays[idx]);
+
+        // Fast attack, exponential decay for bell/xylophone strike
+        gainNode.gain.setValueAtTime(0.001, now + delays[idx]);
+        gainNode.gain.linearRampToValueAtTime(0.4, now + delays[idx] + 0.01);
+        gainNode.gain.exponentialRampToValueAtTime(0.001, now + delays[idx] + 0.8);
+
+        // Bandpass filter to make it sound pure and metallic
+        const filter = audioCtx.createBiquadFilter();
+        filter.type = 'bandpass';
+        filter.frequency.value = freq;
+        filter.Q.value = 1.2;
+
+        osc.connect(filter);
+        filter.connect(gainNode);
+        gainNode.connect(audioCtx.destination);
+
+        osc.start(now + delays[idx]);
+        osc.stop(now + delays[idx] + 0.9);
+      });
+    }
+
+    // Local Partnerships Switcher
+    const partnerData = {
+      salon: {
+        give: 'Клиент салона при чеке от 2 000 ₽ получает флаер на десерт «Розовая корова» бесплатно при заказе пиццы.',
+        take: 'Наш гость при счете от 1 500 ₽ получает купон на скидку 15% на услуги салона-партнера.'
+      },
+      fitness: {
+        give: 'Посетитель клуба при покупке абонемента получает купон на легкую фитнес-пиццу на цельнозерновом тесте.',
+        take: 'Наш гость получает бесплатное гостевое посещение в тренажерный зал партнера при любом заказе навынос.'
+      },
+      flower: {
+        give: 'Покупатель букета цветов получает приглашение на романтический бокал игристого в нашей пиццерии.',
+        take: 'Наш гость получает скидку 10% на флористические композиции при предзаказе стола для свиданий.'
+      },
+      book: {
+        give: 'Покупатель художественной книги получает скидку 15% на пиццу для чтения в зале по кодовому слову.',
+        take: 'Наш гость получает в подарок электронную книгу от книжного партнера по ссылке в чеке.'
+      }
+    };
+
+    function switchPartner(partnerKey, event) {
+      const widget = event.target.closest('.partners-widget');
+      widget.querySelectorAll('.partner-btn').forEach(btn => btn.classList.remove('active'));
+      event.target.classList.add('active');
+
+      const giveEl = document.getElementById('partner-give');
+      const takeEl = document.getElementById('partner-take');
+
+      if (giveEl && takeEl && partnerData[partnerKey]) {
+        giveEl.style.opacity = 0;
+        takeEl.style.opacity = 0;
+
+        setTimeout(() => {
+          giveEl.innerText = partnerData[partnerKey].give;
+          takeEl.innerText = partnerData[partnerKey].take;
+          giveEl.style.transition = 'opacity 0.3s';
+          takeEl.style.transition = 'opacity 0.3s';
+          giveEl.style.opacity = 1;
+          takeEl.style.opacity = 1;
+        }, 150);
+      }
+    }
+
+    // Formatting helper
+    function formatCurrency(val) {
+      return Math.round(val).toLocaleString('ru-RU') + ' ₽';
+    }
+
+    // Animate counter function
+    function animateValue(element, start, end, duration, isCurrency = false, isPercentage = false) {
+      if (start === end) return;
+      const range = end - start;
+      const startTime = new Date().getTime();
+      const endTime = startTime + duration;
+
+      function run() {
+        const now = new Date().getTime();
+        const remaining = Math.max((endTime - now) / duration, 0);
+        const value = end - (remaining * range);
+
+        if (isCurrency) {
+          element.innerText = formatCurrency(value);
+        } else if (isPercentage) {
+          element.innerText = Math.round(value) + '%';
+        } else {
+          element.innerText = Math.round(value).toLocaleString('ru-RU');
+        }
+
+        if (value !== end && now < endTime) {
+          requestAnimationFrame(run);
+        } else {
+          if (isCurrency) {
+            element.innerText = formatCurrency(end);
+          } else if (isPercentage) {
+            element.innerText = Math.round(end) + '%';
+          } else {
+            element.innerText = Math.round(end).toLocaleString('ru-RU');
+          }
+        }
+      }
+
+      requestAnimationFrame(run);
+    }
+
+    // Scroll numbers counter animation
+    function animateScrollNumber(element, start, end, duration, decimals = 0, suffix = '') {
+      const range = end - start;
+      const startTime = new Date().getTime();
+      const endTime = startTime + duration;
+
+      function run() {
+        const now = new Date().getTime();
+        const remaining = Math.max((endTime - now) / duration, 0);
+        const value = end - (remaining * range);
+        element.innerText = value.toFixed(decimals).replace('.', ',') + suffix;
+
+        if (now < endTime) {
+          requestAnimationFrame(run);
+        } else {
+          element.innerText = end.toFixed(decimals).replace('.', ',') + suffix;
+        }
+      }
+      requestAnimationFrame(run);
+    }
+
+    // Scroll Reveal & Stagger Animation Observer
+    const els = document.querySelectorAll('.reveal');
+    const obs = new IntersectionObserver((entries) => {
+      entries.forEach(e => {
+        if (e.isIntersecting) {
+          e.target.classList.add('in');
+
+          // Trigger counter animations inside this element
+          e.target.querySelectorAll('.count-up').forEach(counter => {
+            if (!counter.classList.contains('counted')) {
+              counter.classList.add('counted');
+              const target = parseFloat(counter.getAttribute('data-target'));
+              const suffix = counter.getAttribute('data-suffix') || '';
+              const decimals = parseInt(counter.getAttribute('data-decimals') || '0');
+              animateScrollNumber(counter, 0, target, 1500, decimals, suffix);
+            }
+          });
+
+          obs.unobserve(e.target);
+        }
+      });
+    }, { threshold: 0.1 });
+    els.forEach(el => obs.observe(el));
+
+    // Calculator logic
+    const avgBillSlider = document.getElementById('slider-avg-bill');
+    const birthdaysSlider = document.getElementById('slider-birthdays');
+    const ugcSlider = document.getElementById('slider-ugc');
+
+    const avgBillVal = document.getElementById('val-avg-bill');
+    const birthdaysVal = document.getElementById('val-birthdays');
+    const ugcVal = document.getElementById('val-ugc');
+
+    const costGiftsVal = document.getElementById('dynamic-cost-gifts');
+    const costTotalVal = document.getElementById('dynamic-cost-total');
+    const roiVal = document.getElementById('dynamic-roi');
+    const baseProfitVal = document.getElementById('dynamic-base-profit');
+    const optProfitVal = document.getElementById('dynamic-opt-profit');
+
+    // Dynamic track updates
+    function updateSliderTrack(slider) {
+      if (!slider) return;
+      const min = slider.min ? parseFloat(slider.min) : 0;
+      const max = slider.max ? parseFloat(slider.max) : 100;
+      const value = parseFloat(slider.value);
+      const pct = ((value - min) / (max - min)) * 100;
+      slider.style.setProperty('--pct', `${pct}%`);
+    }
+
+    let prevCostGifts = 79200;
+    let prevCostTotal = 96800;
+    let prevROI = 520;
+    let prevBaseProfit = 503360;
+    let prevOptProfit = 827446;
+
+    function calculateROI() {
+      if (!avgBillSlider) return;
+      const avgBill = parseInt(avgBillSlider.value);
+      const birthdays = parseInt(birthdaysSlider.value);
+      const ugc = parseInt(ugcSlider.value);
+
+      // Update slider label displays
+      avgBillVal.innerText = avgBill.toLocaleString('ru-RU') + ' ₽';
+      birthdaysVal.innerText = birthdays;
+      ugcVal.innerText = ugc + '%';
+
+      // Update track fills
+      updateSliderTrack(avgBillSlider);
+      updateSliderTrack(birthdaysSlider);
+      updateSliderTrack(ugcSlider);
+
+      // Calculate Costs
+      const launchCost = 17600;
+      const costPerBirthday = 110;
+      const annualGiftsCost = birthdays * 12 * costPerBirthday;
+      const totalCost = launchCost + annualGiftsCost;
+
+      // Calculate Revenues
+      const baseRevenue = birthdays * 12 * (ugc / 100) * avgBill * 1.286;
+      const baseProfit = baseRevenue - totalCost;
+      const roi = (baseProfit / totalCost) * 100;
+
+      const optRevenue = baseRevenue * 1.54;
+      const optProfit = optRevenue - totalCost;
+
+      // Trigger visual pulse on ROI card
+      roiVal.classList.add('pulse');
+      setTimeout(() => roiVal.classList.remove('pulse'), 200);
+
+      // Animate values
+      animateValue(costGiftsVal, prevCostGifts, annualGiftsCost, 250, true);
+      animateValue(costTotalVal, prevCostTotal, totalCost, 250, true);
+      animateValue(roiVal, prevROI, roi, 250, false, true);
+      animateValue(baseProfitVal, prevBaseProfit, baseProfit, 250, true);
+      animateValue(optProfitVal, prevOptProfit, optProfit, 250, true);
+
+      // Keep memory of previous values for smooth stepping
+      prevCostGifts = annualGiftsCost;
+      prevCostTotal = totalCost;
+      prevROI = roi;
+      prevBaseProfit = baseProfit;
+      prevOptProfit = optProfit;
+    }
+
+    // Bind event listeners
+    if (avgBillSlider) {
+      [avgBillSlider, birthdaysSlider, ugcSlider].forEach(slider => {
+        slider.addEventListener('input', calculateROI);
+      });
+
+      // Initial runs
+      updateSliderTrack(avgBillSlider);
+      updateSliderTrack(birthdaysSlider);
+      updateSliderTrack(ugcSlider);
+    }
+  </script>
+
+</body>
+
+</html>
